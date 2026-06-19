@@ -1,0 +1,170 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 500px) {
+  .statsGrid { grid-template-columns: 1fr; }
+}
+
+.statCard {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.statCard.highlight {
+  background: #EEEDFE;
+  border-color: #AFA9EC;
+}
+
+.statNum {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  padding: 1.25rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.tab {
+  padding: 6px 16px;
+  font-size: 13px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tab.active {
+  background: #EEEDFE;
+  border-color: #AFA9EC;
+  color: #3C3489;
+  font-weight: 500;
+}
+
+.topicRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.topicRow:last-child { border-bottom: none; }
+
+.topicName {
+  font-size: 14px;
+  flex: 1.5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.focusBadge {
+  font-size: 10px;
+  background: #FFF3DC;
+  color: #9A6700;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-weight: 500;
+}
+
+.barWrap {
+  flex: 2;
+  height: 6px;
+  background: #f0f0f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.barStrong { background: #1D9E75; }
+.barWeak   { background: #D85A30; }
+
+.topicPct {
+  font-size: 12px;
+  color: #888;
+  width: 36px;
+  text-align: right;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tagWeak   { background: #FAECE7; color: #993C1D; }
+.tagStrong { background: #E1F5EE; color: #085041; }
+
+.problemRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.problemRow:last-child { border-bottom: none; }
+
+.probTitle {
+  font-size: 14px;
+  flex: 1;
+}
+
+.diff {
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.diffEasy { background: #EAF3DE; color: #3B6D11; }
+.diffMed  { background: #FAEEDA; color: #854F0B; }
+.diffHard { background: #FCEBEB; color: #A32D2D; }
+
+.probTopic {
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.probLink {
+  font-size: 13px;
+  color: #534AB7;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.probLink:hover { text-decoration: underline; }
